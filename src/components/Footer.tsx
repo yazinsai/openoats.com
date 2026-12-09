@@ -45,6 +45,9 @@ export function Footer() {
           >
             Issues
           </a>
+          <a href="/privacy" className="hover:text-ink transition-colors">
+            Privacy
+          </a>
         </nav>
       </div>
     </footer>

@@ -4,10 +4,10 @@ import { DMG_URL, REPO_URL } from "@/lib/site";
 import { Logo } from "./Logo";
 
 const LINKS = [
-  ["How it works", "#how-it-works"],
-  ["Reliability", "#reliability"],
-  ["Privacy", "#privacy"],
-  ["FAQ", "#faq"],
+  ["How it works", "/#how-it-works"],
+  ["Reliability", "/#reliability"],
+  ["Privacy", "/#privacy"],
+  ["FAQ", "/#faq"],
 ];
 
 export function Nav() {

@@ -12,6 +12,10 @@ export const FAQ: { q: string; a: string }[] = [
     a: "No. The Transcript is made on your Mac with no account and no key. For Notes, pick a model in Settings: a local one like Ollama or LM Studio needs no key, or add a key for OpenAI, OpenRouter, Anthropic, Gemini and others.",
   },
   {
+    q: "Can it use my Google Calendar and Google Drive?",
+    a: "Optionally. Connect a Google account in Settings and OpenOats can name each Meeting after its Google Calendar event and copy the Meeting file and audio into a Drive folder it creates. It reads only calendar events and only the Drive files it made, straight from your Mac. See the privacy policy.",
+  },
+  {
     q: "What happens if my Mac crashes mid-meeting?",
     a: "Audio is written to disk every couple of seconds. The next time OpenOats opens, it recovers the Meeting, marks it as interrupted and processes it as usual. In testing, a killed recording lost 1.1 seconds of audio.",
   },
