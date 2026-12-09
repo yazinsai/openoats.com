@@ -78,9 +78,10 @@ export default function PrivacyPage() {
             ]}
           />
           <P>
-            Google data goes only between your Mac and Google. It is never sent to the developer of OpenOats or to
-            anyone else, never sold, never used for advertising, and never used to train AI models. The sign-in token
-            is stored in your Mac&apos;s Keychain.
+            Google data goes only between your Mac and Google, over encrypted HTTPS connections. It is never sent to the
+            developer of OpenOats, to any AI model or provider, or to anyone else, never sold, never used for
+            advertising, and never used to train AI models. The sign-in token is stored in your Mac&apos;s Keychain,
+            which encrypts it and limits access to OpenOats.
           </P>
           <P>
             OpenOats&apos;s use and transfer to any other app of information received from Google APIs will adhere to
