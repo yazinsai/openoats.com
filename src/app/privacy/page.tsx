@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 const UPDATED = "December 9, 2026";
-const CONTACT = "yazin87@gmail.com";
+const CONTACT = "support@openoats.com";
 
 function H({ children }: { children: React.ReactNode }) {
   return <h2 className="mt-12 text-[22px] font-semibold tracking-tight text-ink">{children}</h2>;
